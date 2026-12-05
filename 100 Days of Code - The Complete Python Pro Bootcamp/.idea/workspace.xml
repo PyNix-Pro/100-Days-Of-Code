@@ -4,13 +4,12 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3818f1d6-e628-48c9-8955-dee8e546cfe8" name="Changes" comment="Done mathematical operations in Day 2">
+    <list default="true" id="3818f1d6-e628-48c9-8955-dee8e546cfe8" name="Changes" comment="Corrected the mistakes in Python Pizza">
       <change beforePath="$PROJECT_DIR$/.idea/100 Days of Code - The Complete Python Pro Bootcamp.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/100 Days of Code - The Complete Python Pro Bootcamp.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Day 3/Logical Operators/task-info.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/Day 3/Logical Operators/task-info.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Day 3/Logical Operators/task.py" beforeDir="false" afterPath="$PROJECT_DIR$/Day 3/Logical Operators/task.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Day 3/Python Pizza/task-info.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/Day 3/Python Pizza/task-info.yaml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Day 3/Python Pizza/task.py" beforeDir="false" afterPath="$PROJECT_DIR$/Day 3/Python Pizza/task.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -154,61 +153,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.001343302556777" />
-      <entry key="MS500" value="1.2664616840178526" />
-      <entry key="S2" value="1.721191758404829" />
-      <entry key="S5" value="2.267301363974763" />
-      <entry key="S10" value="4.266115075511846" />
-      <entry key="S30" value="10.46631362755364" />
-      <entry key="S60" value="16.828822567371187" />
-      <entry key="M2" value="30.422993389893065" />
-      <entry key="M5" value="61.61032437262923" />
-      <entry key="M10" value="92.0618696292203" />
-      <entry key="M15" value="110.06253823361607" />
-      <entry key="M30" value="136.015905155503" />
-      <entry key="H1" value="154.03570789497692" />
-      <entry key="H2" value="177.81274567475464" />
-      <entry key="H4" value="246.04912282926102" />
-      <entry key="D1" value="515.0802239872876" />
-      <entry key="W1" value="618.8070668006416" />
+      <entry key="MS100" value="1.0000000000000002" />
+      <entry key="MS500" value="1.0007287342571791" />
+      <entry key="S2" value="1.2950165942905345" />
+      <entry key="S5" value="2.454475976625443" />
+      <entry key="S10" value="4.55880945026959" />
+      <entry key="S30" value="11.238158560752861" />
+      <entry key="S60" value="18.041112641120062" />
+      <entry key="M2" value="31.829483244271927" />
+      <entry key="M5" value="63.33226188436353" />
+      <entry key="M10" value="94.10997848555692" />
+      <entry key="M15" value="112.3046476901665" />
+      <entry key="M30" value="138.5480580245573" />
+      <entry key="H1" value="156.77092000593356" />
+      <entry key="H2" value="180.6600553509037" />
+      <entry key="H4" value="248.9437122894434" />
+      <entry key="D1" value="518.0435607005682" />
+      <entry key="W1" value="621.8007774314716" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.4053031633494687E-99" />
-      <entry key="MS500" value="1.6965005499779034E-20" />
-      <entry key="S2" value="1.1412733925231172E-5" />
-      <entry key="S5" value="0.010605624670588662" />
-      <entry key="S10" value="0.11062368397950408" />
-      <entry key="S30" value="0.71148185175882" />
-      <entry key="S60" value="1.5444684825383905" />
-      <entry key="M2" value="2.9633654493765893" />
-      <entry key="M5" value="5.447311872263621" />
-      <entry key="M10" value="7.618581690339759" />
-      <entry key="M15" value="8.847391515951644" />
-      <entry key="M30" value="10.555343744328418" />
-      <entry key="H1" value="11.70427980595004" />
-      <entry key="H2" value="13.251480847350578" />
-      <entry key="H4" value="17.66800998865549" />
-      <entry key="D1" value="34.439363030789245" />
-      <entry key="W1" value="40.77259185130301" />
+      <entry key="MS100" value="3.301084241839253E-126" />
+      <entry key="MS500" value="8.011822545139433E-26" />
+      <entry key="S2" value="5.320274269119576E-7" />
+      <entry key="S5" value="0.00311138665886611" />
+      <entry key="S10" value="0.059917955078817454" />
+      <entry key="S30" value="0.5799627698395993" />
+      <entry key="S60" value="1.394431531043224" />
+      <entry key="M2" value="2.815751247385696" />
+      <entry key="M5" value="5.337106502669898" />
+      <entry key="M10" value="7.541121587124855" />
+      <entry key="M15" value="8.787320278621397" />
+      <entry key="M30" value="10.519448841298416" />
+      <entry key="H1" value="11.684361848759046" />
+      <entry key="H2" value="13.24020057977364" />
+      <entry key="H4" value="17.660488477894578" />
+      <entry key="D1" value="34.436919046815426" />
+      <entry key="W1" value="40.772178492936916" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.009299596875712817" />
-      <entry key="MS500" value="0.6229911225506857" />
-      <entry key="S2" value="1.488688846559599" />
-      <entry key="S5" value="2.173611151454295" />
-      <entry key="S10" value="4.308724439723753" />
-      <entry key="S30" value="11.129596714364624" />
-      <entry key="S60" value="18.330308195485088" />
-      <entry key="M2" value="33.341896734661944" />
-      <entry key="M5" value="67.01674920205708" />
-      <entry key="M10" value="99.64597669625297" />
-      <entry key="M15" value="118.88066390145303" />
-      <entry key="M30" value="146.55177592856734" />
-      <entry key="H1" value="165.72852458146158" />
-      <entry key="H2" value="191.0576310292709" />
-      <entry key="H4" value="263.71290495734587" />
-      <entry key="D1" value="549.5183386773249" />
-      <entry key="W1" value="659.5794516127763" />
+      <entry key="MS100" value="0.6113201388460344" />
+      <entry key="MS500" value="0.9069015099951849" />
+      <entry key="S2" value="1.2502576875067075" />
+      <entry key="S5" value="2.399954334672736" />
+      <entry key="S10" value="4.562378912705975" />
+      <entry key="S30" value="11.770232020482876" />
+      <entry key="S60" value="19.39210765462939" />
+      <entry key="M2" value="34.60058432729057" />
+      <entry key="M5" value="68.62832540915225" />
+      <entry key="M10" value="101.61648066475753" />
+      <entry key="M15" value="121.06256979437592" />
+      <entry key="M30" value="149.04793417987048" />
+      <entry key="H1" value="168.4437551702253" />
+      <entry key="H2" value="193.89362448968345" />
+      <entry key="H4" value="266.59995391878203" />
+      <entry key="D1" value="552.4792280296668" />
+      <entry key="W1" value="662.572748392238" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -223,35 +222,35 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Edu.LearningObjectsStorageType": "SQLite",
-    "KEY_CHAT_IN_TOOLWINDOW": "false",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Python.task.executor": "Run",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "last_opened_file_path": "/home/pynix/Repositories/100-Days-Of-Code/100 Days of Code - The Complete Python Pro Bootcamp",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyWorkspaceStructureConfigurable",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Edu.LearningObjectsStorageType&quot;: &quot;SQLite&quot;,
+    &quot;KEY_CHAT_IN_TOOLWINDOW&quot;: &quot;false&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.task.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/pynix/Repositories/100-Days-Of-Code/100 Days of Code - The Complete Python Pro Bootcamp&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyWorkspaceStructureConfigurable&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-34611be1ca5a-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.206" />
+        <option value="bundled-python-sdk-342d7f33e45b-e0583fc556d1-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-263.7307.351" />
       </set>
     </attachedChunks>
   </component>
@@ -279,6 +278,9 @@
       <workItem from="1791292957374" duration="1543000" />
       <workItem from="1791503234372" duration="639000" />
       <workItem from="1791986047063" duration="957000" />
+      <workItem from="1796397078073" duration="3072000" />
+      <workItem from="1796457431010" duration="747000" />
+      <workItem from="1796491180370" duration="1280000" />
     </task>
     <task id="LOCAL-00001" summary="Added the code for 2nd lesson">
       <option name="closed" value="true" />
@@ -336,7 +338,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795569389949</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="Corrected the mistakes in Python Pizza">
+      <option name="closed" value="true" />
+      <created>1795653481051</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1795653481051</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -348,9 +358,10 @@
     <MESSAGE value="Added variables and length function" />
     <MESSAGE value="Completed Day 1" />
     <MESSAGE value="Done mathematical operations in Day 2" />
-    <option name="LAST_COMMIT_MESSAGE" value="Done mathematical operations in Day 2" />
+    <MESSAGE value="Corrected the mistakes in Python Pizza" />
+    <option name="LAST_COMMIT_MESSAGE" value="Corrected the mistakes in Python Pizza" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/100_Days_of_Code___The_Complete_Python_Pro_Bootcamp$task.coverage" NAME="task Coverage Results" MODIFIED="1790924731957" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Day 2/Mathematical Operations" />
+    <SUITE FILE_PATH="coverage/100_Days_of_Code___The_Complete_Python_Pro_Bootcamp$task.coverage" NAME="task Coverage Results" MODIFIED="1796493760660" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Day 3/Logical Operators" />
   </component>
 </project>
