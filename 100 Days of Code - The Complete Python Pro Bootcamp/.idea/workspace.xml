@@ -4,12 +4,12 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3818f1d6-e628-48c9-8955-dee8e546cfe8" name="Changes" comment="Corrected the mistakes in Python Pizza">
-      <change beforePath="$PROJECT_DIR$/.idea/100 Days of Code - The Complete Python Pro Bootcamp.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/100 Days of Code - The Complete Python Pro Bootcamp.iml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+    <list default="true" id="3818f1d6-e628-48c9-8955-dee8e546cfe8" name="Changes" comment="added changes in roller coaster">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Day 3/Logical Operators/task.py" beforeDir="false" afterPath="$PROJECT_DIR$/Day 3/Logical Operators/task.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Day 3/Python Pizza/task-info.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/Day 3/Python Pizza/task-info.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Day 3/Python Pizza/task.py" beforeDir="false" afterPath="$PROJECT_DIR$/Day 3/Python Pizza/task.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Day 3/Treasure Island Project/task-info.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/Day 3/Treasure Island Project/task-info.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Day 3/Treasure Island Project/task.py" beforeDir="false" afterPath="$PROJECT_DIR$/Day 3/Treasure Island Project/task.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,7 +28,7 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/PyNix-Pro/100-Days-Of-Code.git&quot;,
-    &quot;accountId&quot;: &quot;d0a55eca-84cb-475f-b3c3-1bcc7a3200c9&quot;
+    &quot;accountId&quot;: &quot;d7c4f308-6421-49cf-90ae-4f8d462418e7&quot;
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
@@ -153,61 +153,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000000000000002" />
-      <entry key="MS500" value="1.0007287342571791" />
-      <entry key="S2" value="1.2950165942905345" />
-      <entry key="S5" value="2.454475976625443" />
-      <entry key="S10" value="4.55880945026959" />
-      <entry key="S30" value="11.238158560752861" />
-      <entry key="S60" value="18.041112641120062" />
-      <entry key="M2" value="31.829483244271927" />
-      <entry key="M5" value="63.33226188436353" />
-      <entry key="M10" value="94.10997848555692" />
-      <entry key="M15" value="112.3046476901665" />
-      <entry key="M30" value="138.5480580245573" />
-      <entry key="H1" value="156.77092000593356" />
-      <entry key="H2" value="180.6600553509037" />
-      <entry key="H4" value="248.9437122894434" />
-      <entry key="D1" value="518.0435607005682" />
-      <entry key="W1" value="621.8007774314716" />
+      <entry key="MS100" value="1.2414842360647613" />
+      <entry key="MS500" value="1.8311028123797568" />
+      <entry key="S2" value="3.7608750974391034" />
+      <entry key="S5" value="6.944427722191461" />
+      <entry key="S10" value="10.551440893760315" />
+      <entry key="S30" value="21.395959609599178" />
+      <entry key="S60" value="36.82947323941348" />
+      <entry key="M2" value="64.59963124932354" />
+      <entry key="M5" value="128.5311206311733" />
+      <entry key="M10" value="204.7542319067089" />
+      <entry key="M15" value="271.3318792860965" />
+      <entry key="M30" value="442.2436198871357" />
+      <entry key="H1" value="656.3676119055178" />
+      <entry key="H2" value="851.7509172785493" />
+      <entry key="H4" value="1029.4362170133602" />
+      <entry key="D1" value="1426.6391665051465" />
+      <entry key="W1" value="1566.811353157716" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="3.301084241839253E-126" />
-      <entry key="MS500" value="8.011822545139433E-26" />
-      <entry key="S2" value="5.320274269119576E-7" />
-      <entry key="S5" value="0.00311138665886611" />
-      <entry key="S10" value="0.059917955078817454" />
-      <entry key="S30" value="0.5799627698395993" />
-      <entry key="S60" value="1.394431531043224" />
-      <entry key="M2" value="2.815751247385696" />
-      <entry key="M5" value="5.337106502669898" />
-      <entry key="M10" value="7.541121587124855" />
-      <entry key="M15" value="8.787320278621397" />
-      <entry key="M30" value="10.519448841298416" />
-      <entry key="H1" value="11.684361848759046" />
-      <entry key="H2" value="13.24020057977364" />
-      <entry key="H4" value="17.660488477894578" />
-      <entry key="D1" value="34.436919046815426" />
-      <entry key="W1" value="40.772178492936916" />
+      <entry key="MS100" value="1.4260836038556567E-27" />
+      <entry key="MS500" value="4.273945671822267E-6" />
+      <entry key="S2" value="0.04546850789282885" />
+      <entry key="S5" value="0.29400994042555156" />
+      <entry key="S10" value="0.6274123887878899" />
+      <entry key="S30" value="1.8764897962444884" />
+      <entry key="S60" value="3.4219321556107576" />
+      <entry key="M2" value="5.586958401256388" />
+      <entry key="M5" value="9.04045190966808" />
+      <entry key="M10" value="11.416772984722652" />
+      <entry key="M15" value="12.756516790143042" />
+      <entry key="M30" value="16.15497019170826" />
+      <entry key="H1" value="21.46308169427492" />
+      <entry key="H2" value="27.388166264086948" />
+      <entry key="H4" value="34.612735004680275" />
+      <entry key="D1" value="55.55908469492026" />
+      <entry key="W1" value="63.457022354825014" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.6113201388460344" />
-      <entry key="MS500" value="0.9069015099951849" />
-      <entry key="S2" value="1.2502576875067075" />
-      <entry key="S5" value="2.399954334672736" />
-      <entry key="S10" value="4.562378912705975" />
-      <entry key="S30" value="11.770232020482876" />
-      <entry key="S60" value="19.39210765462939" />
-      <entry key="M2" value="34.60058432729057" />
-      <entry key="M5" value="68.62832540915225" />
-      <entry key="M10" value="101.61648066475753" />
-      <entry key="M15" value="121.06256979437592" />
-      <entry key="M30" value="149.04793417987048" />
-      <entry key="H1" value="168.4437551702253" />
-      <entry key="H2" value="193.89362448968345" />
-      <entry key="H4" value="266.59995391878203" />
-      <entry key="D1" value="552.4792280296668" />
-      <entry key="W1" value="662.572748392238" />
+      <entry key="MS100" value="0.43899453257732235" />
+      <entry key="MS500" value="1.5506047322511771" />
+      <entry key="S2" value="3.7001273001080595" />
+      <entry key="S5" value="7.155602039741502" />
+      <entry key="S10" value="11.091597260100954" />
+      <entry key="S30" value="23.161995400863056" />
+      <entry key="S60" value="40.14898230715483" />
+      <entry key="M2" value="70.1007149050354" />
+      <entry key="M5" value="137.51144143684706" />
+      <entry key="M10" value="216.13043485177013" />
+      <entry key="M15" value="284.0563757373738" />
+      <entry key="M30" value="458.374839091042" />
+      <entry key="H1" value="677.8123959297204" />
+      <entry key="H2" value="879.126424148045" />
+      <entry key="H4" value="1064.0407698043484" />
+      <entry key="D1" value="1482.1961384657573" />
+      <entry key="W1" value="1630.2680358177254" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -243,7 +243,7 @@
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
     &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.pycharm.community.ide.impl.configuration.interpreter.PyWorkspaceStructureConfigurable&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.intellij.air.settings.ai.providers&quot;,
     &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
 }</component>
@@ -280,7 +280,10 @@
       <workItem from="1791986047063" duration="957000" />
       <workItem from="1796397078073" duration="3072000" />
       <workItem from="1796457431010" duration="747000" />
-      <workItem from="1796491180370" duration="1280000" />
+      <workItem from="1796491180370" duration="5228000" />
+      <workItem from="1796497834089" duration="1474000" />
+      <workItem from="1796835072688" duration="1170000" />
+      <workItem from="1796865129378" duration="41000" />
     </task>
     <task id="LOCAL-00001" summary="Added the code for 2nd lesson">
       <option name="closed" value="true" />
@@ -362,6 +365,6 @@
     <option name="LAST_COMMIT_MESSAGE" value="Corrected the mistakes in Python Pizza" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
-    <SUITE FILE_PATH="coverage/100_Days_of_Code___The_Complete_Python_Pro_Bootcamp$task.coverage" NAME="task Coverage Results" MODIFIED="1796493760660" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Day 3/Logical Operators" />
+    <SUITE FILE_PATH="coverage/100_Days_of_Code___The_Complete_Python_Pro_Bootcamp$task.coverage" NAME="task Coverage Results" MODIFIED="1796835996366" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/Day 3/Treasure Island Project" />
   </component>
 </project>
